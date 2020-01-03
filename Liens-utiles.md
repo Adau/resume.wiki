@@ -1,4 +1,4 @@
-* [html2pdf.js](https://github.com/eKoopmans/html2pdf.js) : Convertir un élément HTML en PDF
+* [html2pdf.js](https://github.com/eKoopmans/html2pdf.js) / [jsPDF](https://github.com/MrRio/jsPDF) ([Exemple](https://codesandbox.io/s/zro4v69kp3)) : Convertir un élément HTML en PDF
 * [oriDomi](https://github.com/dmotz/oriDomi) : Ajouter un effet plié sur un élément HTML
 * [Fonction CSS element()](http://iamvdo.me/blog/la-fonction-element-en-css#effet-3d-paperfold) : Générer une image à partir d'un élément HTML
 * [HTML-Sheets-of-Paper](https://github.com/delight-im/HTML-Sheets-of-Paper) : Définir les styles CSS d'une page A4
