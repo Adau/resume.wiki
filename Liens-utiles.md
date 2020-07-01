@@ -6,3 +6,4 @@
 * [Tucked Corners](https://codepen.io/chriscoyier/pen/rLXJzO) : Ajouter un effet de papier
 * [Pseudo-elements: Example 3](https://codepen.io/shadeed/pen/be104604ada76a7fa854bffca1d6b806) : Ajouter de l'ombre sur un élément HTML
 * [Creepyface](https://creepyface.io/) : Suivre des yeux le pointeur de la souris
+* [CSS folded poster effect](https://codepen.io/lynnandtonic/full/PoZpjOr) : Ajouter un effet de papier plié sur un élément HTML
